@@ -1,0 +1,193 @@
+{
+  "schema": "github-app-release/release-v1",
+  "generated_at": "2026-12-01T12:28:49+00:00",
+  "mode": "source-required",
+  "source_root": "C:\\Users\\admin\\WorkBuddy\\2026-11-30-20-23-55\\panrush",
+  "staging_dir": "C:\\Users\\admin\\WorkBuddy\\2026-11-30-20-23-55\\panrush\\.release-staging",
+  "total_files": 20,
+  "total_bytes": 338744,
+  "total_size": "330.8 KB",
+  "files": [
+    {
+      "path": ".gitignore",
+      "source_path": ".gitignore",
+      "size": 219,
+      "sha256": "f0ec2f6e82b476bf6103da3c0400658468c0bee7f0945f0dccabf3480a0ec3f3",
+      "tag": "build-config"
+    },
+    {
+      "path": "README.md",
+      "source_path": "README.md",
+      "size": 11711,
+      "sha256": "5b9bc70e294c3129bd87bda4eeadc25769e60d09c758cb552fd1664fdcde89fe",
+      "tag": "metadata"
+    },
+    {
+      "path": "config.example.json",
+      "source_path": "config.example.json",
+      "size": 935,
+      "sha256": "fd8fcc6a9513806636257d2389f05b121b2ebbeacc094915c2af08ed7bdcc7a5",
+      "tag": "asset"
+    },
+    {
+      "path": "guide.config.json",
+      "source_path": "guide.config.json",
+      "size": 4092,
+      "sha256": "c7b7f1199cd6dca7a297be62a9acd385bdfbd60e7641a94c3c6bc73eab591213",
+      "tag": "build-config"
+    },
+    {
+      "path": "guide.html",
+      "source_path": "(generated)",
+      "size": 20737,
+      "sha256": "e8a37cdac4b0c680e6b9c1e0ef566bdde1d8d1422c901078770493a00b2ebe5c",
+      "tag": "generated-guide"
+    },
+    {
+      "path": "lib/cookie-vault.js",
+      "source_path": "lib/cookie-vault.js",
+      "size": 16451,
+      "sha256": "ed529ad1580b2e427ecb947a593ee4b44eb23e59a21375d46e9d4224e8ebe344",
+      "tag": "source"
+    },
+    {
+      "path": "lib/engine.js",
+      "source_path": "lib/engine.js",
+      "size": 35555,
+      "sha256": "9877e195955b9095f00f8f0eafc640eddbef42251283e58e7f95f816290c4687",
+      "tag": "source"
+    },
+    {
+      "path": "lib/http-range.js",
+      "source_path": "lib/http-range.js",
+      "size": 6226,
+      "sha256": "75ca9268d5bde5f8342590c84bd68fc39c6f0500540a23da61de64d68e0772c1",
+      "tag": "source"
+    },
+    {
+      "path": "lib/manager.js",
+      "source_path": "lib/manager.js",
+      "size": 6501,
+      "sha256": "06cda78403aabc98487c081710c54b2edf9ba32887e4a6258589757d89ac5582",
+      "tag": "source"
+    },
+    {
+      "path": "lib/openlist.js",
+      "source_path": "lib/openlist.js",
+      "size": 10347,
+      "sha256": "700d55c76b472d024a58737d54a42ebcf5f5427c76077503098e960a64066f4e",
+      "tag": "source"
+    },
+    {
+      "path": "lib/qr-login.js",
+      "source_path": "lib/qr-login.js",
+      "size": 11540,
+      "sha256": "7bbe379e1c833ae706d3c2c2bf290a0af064e2ff03e415b00e11b60e0198253c",
+      "tag": "source"
+    },
+    {
+      "path": "lib/qrcode.js",
+      "source_path": "lib/qrcode.js",
+      "size": 13364,
+      "sha256": "733b3e50aac8e72ee4efba8abb7aea355952208b0dcf91cd1e3903d1c3892f21",
+      "tag": "source"
+    },
+    {
+      "path": "lib/resolver-health.js",
+      "source_path": "lib/resolver-health.js",
+      "size": 17950,
+      "sha256": "ea23c4c7618064aaf65271af691e217406278a4d07248f239f1b7031e87a2ee9",
+      "tag": "source"
+    },
+    {
+      "path": "lib/share-resolver.js",
+      "source_path": "lib/share-resolver.js",
+      "size": 30417,
+      "sha256": "04ba9089cdb7b877200427dcc837e705a650fb74e9444a49bd88f69cc4667181",
+      "tag": "source"
+    },
+    {
+      "path": "lib/util.js",
+      "source_path": "lib/util.js",
+      "size": 9412,
+      "sha256": "adf375eb104aad18c2f85cd806c053157dd4d3c7874f9afc34068c9b8647b85d",
+      "tag": "source"
+    },
+    {
+      "path": "package.json",
+      "source_path": "package.json",
+      "size": 387,
+      "sha256": "c4903522fd2884282bf65512dd95729ea2e69aa42862605796db3d151bdb60e8",
+      "tag": "build-config"
+    },
+    {
+      "path": "public/app.js",
+      "source_path": "public/app.js",
+      "size": 53916,
+      "sha256": "72b5ecfdf2203fbd29ee3fef1f18ed7cf3a8707340b2eb11fbe5818b6a35e8e6",
+      "tag": "source"
+    },
+    {
+      "path": "public/index.html",
+      "source_path": "public/index.html",
+      "size": 21146,
+      "sha256": "feacf10b91a80a9b276448848667ce1b373d39ea287ba6c20aed006ac0d709a8",
+      "tag": "asset"
+    },
+    {
+      "path": "public/style.css",
+      "source_path": "public/style.css",
+      "size": 39219,
+      "sha256": "8bb07ddda68a02a5d63f9941521923b28b97b501f9ac5c5cca8e5f9129549b54",
+      "tag": "asset"
+    },
+    {
+      "path": "server.js",
+      "source_path": "server.js",
+      "size": 28619,
+      "sha256": "6aa5359e95f3d7f38648a6cfa7eb08135155a47e4640148ec1c246b59605e9e0",
+      "tag": "source"
+    }
+  ],
+  "review_pending": [
+    {
+      "path": "data/downloads/817f4dd9a83b",
+      "reason": "无法判定用途，需人工确认",
+      "tag": "unknown"
+    },
+    {
+      "path": "data/downloads/817f4dd9a83b (1)",
+      "reason": "无法判定用途，需人工确认",
+      "tag": "unknown"
+    },
+    {
+      "path": "data/downloads/817f4dd9a83b (2)",
+      "reason": "无法判定用途，需人工确认",
+      "tag": "unknown"
+    },
+    {
+      "path": "data/downloads/817f4dd9a83b (3)",
+      "reason": "无法判定用途，需人工确认",
+      "tag": "unknown"
+    },
+    {
+      "path": "data/downloads/817f4dd9a83b (4)",
+      "reason": "无法判定用途，需人工确认",
+      "tag": "unknown"
+    },
+    {
+      "path": "data/downloads/你要卖宝.mp3",
+      "reason": "位于非产物目录的资源，需确认是否为交付内容",
+      "tag": "asset"
+    },
+    {
+      "path": "data/state/tasks.json",
+      "reason": "位于非产物目录的资源，需确认是否为交付内容",
+      "tag": "asset"
+    }
+  ],
+  "guide_status": "copied",
+  "index_link_status": "skipped",
+  "build_dir_flattened": false,
+  "build_dir": null
+}

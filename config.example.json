@@ -1,0 +1,31 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8787
+  },
+  "download": {
+    "outputDir": "./data/downloads",
+    "defaultConnections": 16,
+    "maxConnections": 64,
+    "readBufferKB": 64,
+    "maxRetries": 5,
+    "timeoutSeconds": 30,
+    "verifyHash": true
+  },
+  "openlist": {
+    "baseUrl": "http://127.0.0.1:5246",
+    "username": "",
+    "password": "",
+    "token": ""
+  },
+  "manualCookies": {},
+  "profiles": {
+    "baidu": { "connections": 4, "note": "百度官方直链：并发过高易失败" },
+    "quark": { "connections": 16, "note": "夸克：从保守值起步，实测再调" },
+    "aliyun": { "connections": 8, "note": "阿里云盘默认" },
+    "xunlei": { "connections": 8, "note": "迅雷云盘默认" },
+    "123pan": { "connections": 8, "note": "123 云盘默认" },
+    "pikpak": { "connections": 8, "note": "PikPak 默认" },
+    "direct": { "connections": 16, "note": "普通 HTTP 直链" }
+  }
+}

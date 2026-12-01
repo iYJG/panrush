@@ -1,0 +1,16 @@
+{
+  "name": "panrush",
+  "version": "1.0.0",
+  "description": "全网盘直链 + 高速下载工作台：OpenList 直链层 + Gopeed 式 Range 多连接下载引擎",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run.js",
+    "selftest": "node test/run.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "private": true
+}

@@ -1,0 +1,82 @@
+{
+  "name": "PanRush",
+  "version": "1.3.0",
+  "tagline": "把网盘直链变成本地多连接高速下载的桌面工作台",
+  "description": "PanRush 是一个零外部依赖的本地下载工作台：用 OpenList 把百度网盘、夸克、阿里云盘、迅雷云盘、123、PikPak 的分享链接转成官方直链，再用 Gopeed 式 Range 多连接引擎分段并发拉取。加速只来自官方直链 + HTTP Range 并发 + 连接数调优，不做限速破解。需要 Node.js 18+，在本地 node server.js 运行，浏览器打开 127.0.0.1:8787 使用。",
+  "repo_url": "https://github.com/iYJG/panrush",
+  "features": [
+    {
+      "icon": "bolt",
+      "title": "多连接分块下载",
+      "desc": "慢启动 1→2→4→16 连接，动态对半切块，单文件实测 16 段并发 Range。默认 16 连接，上限可调到 64。"
+    },
+    {
+      "icon": "layers",
+      "title": "断点续传",
+      "desc": "暂停后进度落盘，恢复时只补未完成的区间。实测在 3.1MB 处暂停再恢复，已下载部分不重下。"
+    },
+    {
+      "icon": "shield",
+      "title": "SHA-256 校验",
+      "desc": "下载完成后比对哈希，不一致会明确报错而不是悄悄留一个坏文件。"
+    },
+    {
+      "icon": "gauge",
+      "title": "实时进度与分块可视化",
+      "desc": "每个任务行带分块缩略条，每段宽度对应真实区间大小，被工作窃取切窄的块会明显变细，能直接看出是哪一段在拖后腿。"
+    },
+    {
+      "icon": "package",
+      "title": "自定义保存位置",
+      "desc": "设置页可换下载根目录，带磁盘可用空间检测与目录选择器；单个任务还能在高级选项里单独指定落点。只影响新任务，不打断正在下载的。"
+    },
+    {
+      "icon": "code",
+      "title": "网盘直链解析",
+      "desc": "支持粘贴 HTTP 直链自动识别平台并套用连接数预设，也可接 OpenList 浏览文件树后点选下载。按平台分配并发：百度 4、夸克 16、阿里/迅雷/123/PikPak 8。"
+    },
+    {
+      "icon": "check",
+      "title": "解析能力自检",
+      "desc": "设置页的诊断项会定期探测各平台解析链路是否还活着，链路失效提前告诉你，不用等下载失败才发现。"
+    },
+    {
+      "icon": "info",
+      "title": "凭证只存本机",
+      "desc": "Cookie 与 Token 只写在本机 config.json，前端显示为掩码，不上传任何服务器。"
+    }
+  ],
+  "quick_start": [
+    {
+      "title": "启动服务",
+      "detail": "把 config.example.json 复制为 config.json，然后在这个目录执行 node server.js。"
+    },
+    {
+      "title": "打开工作台",
+      "detail": "浏览器访问 http://127.0.0.1:8787，首页就是下载任务列表。"
+    },
+    {
+      "title": "登录网盘",
+      "detail": "设置 → 网盘登录态 Cookie → 扫码登录夸克或百度，手机 App 确认后 Cookie 自动保存。"
+    },
+    {
+      "title": "新建下载",
+      "detail": "侧边栏「新建任务」粘贴分享链接或直链，自动识别平台；Ctrl+Enter 直接开下。"
+    },
+    {
+      "title": "换保存位置（可选）",
+      "detail": "设置 → 存储 → 下载保存位置 → 浏览选择目录 → 保存位置，之后的下载都会落到新目录。"
+    }
+  ],
+  "notices": [
+    "这是本地服务端应用，不能直接双击 index.html 打开，必须先用 node server.js 启动。",
+    "GitHub Pages 上只有这份说明页，在线页面无法运行下载引擎。",
+    "首次使用务必把 config.example.json 复制为 config.json，里面没有预置任何账号凭证。",
+    "并发越高越依赖账号与网盘服务端策略，百度官方直链建议保持 4 连接，过高会失败。",
+    "加速仅基于官方直链与 HTTP Range 并发，不含任何限速破解或鉴权伪造。",
+    "仓库内不含任何真实 Cookie、Token 或带鉴权参数的下载链接。"
+  ],
+  "links": [
+    { "label": "GitHub 仓库", "url": "https://github.com/iYJG/panrush" }
+  ]
+}
