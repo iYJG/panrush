@@ -1,6 +1,6 @@
 {
   "name": "PanRush",
-  "version": "1.3.0",
+  "version": "1.3.3",
   "tagline": "把网盘直链变成本地多连接高速下载的桌面工作台",
   "description": "PanRush 是一个零外部依赖的本地下载工作台：用 OpenList 把百度网盘、夸克、阿里云盘、迅雷云盘、123、PikPak 的分享链接转成官方直链，再用 Gopeed 式 Range 多连接引擎分段并发拉取。加速只来自官方直链 + HTTP Range 并发 + 连接数调优，不做限速破解。需要 Node.js 18+，在本地 node server.js 运行，浏览器打开 127.0.0.1:8787 使用。",
   "repo_url": "https://github.com/iYJG/panrush",

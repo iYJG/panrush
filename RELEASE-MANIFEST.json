@@ -1,12 +1,12 @@
 {
   "schema": "github-app-release/release-v1",
-  "generated_at": "2026-12-01T12:28:49+00:00",
+  "generated_at": "2026-12-03T14:23:38+00:00",
   "mode": "source-required",
   "source_root": "C:\\Users\\admin\\WorkBuddy\\2026-11-30-20-23-55\\panrush",
   "staging_dir": "C:\\Users\\admin\\WorkBuddy\\2026-11-30-20-23-55\\panrush\\.release-staging",
   "total_files": 20,
-  "total_bytes": 338744,
-  "total_size": "330.8 KB",
+  "total_bytes": 344643,
+  "total_size": "336.6 KB",
   "files": [
     {
       "path": ".gitignore",
@@ -18,8 +18,8 @@
     {
       "path": "README.md",
       "source_path": "README.md",
-      "size": 11711,
-      "sha256": "5b9bc70e294c3129bd87bda4eeadc25769e60d09c758cb552fd1664fdcde89fe",
+      "size": 12286,
+      "sha256": "77e070289676e08576111f4632fe7b0f4d0681964372609777842e2b2fe11973",
       "tag": "metadata"
     },
     {
@@ -33,14 +33,14 @@
       "path": "guide.config.json",
       "source_path": "guide.config.json",
       "size": 4092,
-      "sha256": "c7b7f1199cd6dca7a297be62a9acd385bdfbd60e7641a94c3c6bc73eab591213",
+      "sha256": "23e578a99d597583604bcd695f3a694961a77a8b62f7bb8ae4fcbb804e4dee3d",
       "tag": "build-config"
     },
     {
       "path": "guide.html",
       "source_path": "(generated)",
       "size": 20737,
-      "sha256": "e8a37cdac4b0c680e6b9c1e0ef566bdde1d8d1422c901078770493a00b2ebe5c",
+      "sha256": "67fa386c39e0fd6e9ba685ad996123d4c05689ecdd45be000b5dad1c2ccd4b62",
       "tag": "generated-guide"
     },
     {
@@ -53,8 +53,8 @@
     {
       "path": "lib/engine.js",
       "source_path": "lib/engine.js",
-      "size": 35555,
-      "sha256": "9877e195955b9095f00f8f0eafc640eddbef42251283e58e7f95f816290c4687",
+      "size": 40160,
+      "sha256": "37c3aeb44f19165f528299b33157a5e8550118da8144ce8ca6b4775fd9c1700f",
       "tag": "source"
     },
     {
@@ -144,37 +144,12 @@
     {
       "path": "server.js",
       "source_path": "server.js",
-      "size": 28619,
-      "sha256": "6aa5359e95f3d7f38648a6cfa7eb08135155a47e4640148ec1c246b59605e9e0",
+      "size": 29338,
+      "sha256": "cc9257084f421fec8c1477a4a1700ad6a8c35463808d5b5a1917518b7fd4ba47",
       "tag": "source"
     }
   ],
   "review_pending": [
-    {
-      "path": "data/downloads/817f4dd9a83b",
-      "reason": "无法判定用途，需人工确认",
-      "tag": "unknown"
-    },
-    {
-      "path": "data/downloads/817f4dd9a83b (1)",
-      "reason": "无法判定用途，需人工确认",
-      "tag": "unknown"
-    },
-    {
-      "path": "data/downloads/817f4dd9a83b (2)",
-      "reason": "无法判定用途，需人工确认",
-      "tag": "unknown"
-    },
-    {
-      "path": "data/downloads/817f4dd9a83b (3)",
-      "reason": "无法判定用途，需人工确认",
-      "tag": "unknown"
-    },
-    {
-      "path": "data/downloads/817f4dd9a83b (4)",
-      "reason": "无法判定用途，需人工确认",
-      "tag": "unknown"
-    },
     {
       "path": "data/downloads/你要卖宝.mp3",
       "reason": "位于非产物目录的资源，需确认是否为交付内容",

@@ -552,7 +552,16 @@ async function handle(req, res) {
       }
 
       // 分享链接自动解析：后端自动取浏览器登录态 → 解析成直链
-      if (body.autoResolve) {
+      // 即便前端没标 autoResolve，只要识别出是网盘分享页也强制走解析——
+      // 否则会把分享页 HTML 当文件下成 11KB 的「假完成」。
+      let autoResolve = !!body.autoResolve;
+      if (!autoResolve) {
+        try {
+          const cls = resolver.classify(body.url);
+          if (cls && cls.kind === 'share') autoResolve = true;
+        } catch (_) {}
+      }
+      if (autoResolve) {
         const resolved = await resolver.resolve(body.url);
         const chosen = resolved.files[body.fileIndex || 0];
         if (!chosen) throw new Error('解析结果中没有可下载文件');
@@ -583,7 +592,14 @@ async function handle(req, res) {
       const task = await manager.create(spec);
       return json(res, 201, { task: task.toJSON() });
     } catch (e) {
-      return json(res, 400, { error: e.message });
+      // 解析阶段失败要带上原因码，前端才能提示「去登录」而不是干瞪眼
+      return json(res, e.code === 'NEED_LOGIN' ? 428 : 400, {
+        error: e.message,
+        code: e.code || 'CREATE_FAILED',
+        platform: e.platform,
+        requiresLogin: e.code === 'NEED_LOGIN' || undefined,
+        tried: e.tried || undefined,
+      });
     }
   }
 
